@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="216mm" height="303mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 21600 30300"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil3 {fill:none;fill-rule:nonzero}
+    .fil1 {fill:#3C3CFF;fill-rule:nonzero}
+    .fil2 {fill:#A21231;fill-rule:nonzero}
+    .fil0 {fill:white;fill-rule:nonzero}
+   ]]>
+  </style>
+   <clipPath id="id0" style="clip-rule:nonzero">
+    <path d="M-10.27 30299.22l21420.76 0 0 -30300 -21420.76 0 0 30300z"/>
+   </clipPath>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <polygon class="fil0" points="-10.27,30299.22 21410.49,30299.22 21410.49,-0.78 -10.27,-0.78 "/>
+  <g style="clip-path:url(#id0)">
+   <g id="_1915455615152">
+    <circle class="fil1" cx="6301.12" cy="1681.27" r="20038.91"/>
+    <circle class="fil2" cx="4743.05" cy="910.71" r="20038.91"/>
+   </g>
+  </g>
+  <polygon class="fil3" points="-10.27,30299.22 21410.49,30299.22 21410.49,-0.78 -10.27,-0.78 "/>
+ </g>
+</svg>

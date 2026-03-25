@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>ZYRO QR Generator</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'poppins', sans-serif;
+
+        }
+
+        .image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .container {
+            font-size: 24px;
+            z-index: 1;
+            text-align: center;
+            padding-top: 34px;
+        }
+
+        .qr_main_section {
+            text-align: center;
+            width: 100%;
+            position: relative;
+            padding-top: 9%;
+        }
+
+        .qr_section {
+            background: #ffffff;
+            height: 58%;
+            width: 67%;
+            display: table;
+            margin: 0 auto;
+            text-align: center;
+            border-radius: 3.46px;
+            box-shadow: 0px 0.86px 11.45px 0.86px rgba(150, 150, 150, 0.25);
+
+        }
+
+        p {
+            font-size: 15.37px;
+            color: #353535;
+            font-weight: bold;
+            line-height: 0px;
+            margin: 0px;
+            padding: 11px 0px 7px 0px;
+        }
+
+        .bhim_upi {
+            padding: 8px 0px 14px 0px;
+        }
+
+        .apps_logo {
+            padding: 50px 20px 30px 20px;
+        }
+
+        .serial_number {
+            font-size: 8px;
+            position: absolute;
+            right: 0;
+            top: 0;
+            background: red;
+            z-index: 200;
+        }
+    </style>
+</head>
+
+<body>
+    <div class='image'>
+        <img src='img/background-image.png'>
+    </div>
+
+    <span class='serial_number'>$serial_number</span>
+    <div class='container'>
+        <img src='img/zyro_new_logo.png' alt='zyro logo' width='40%'>
+        <div class='qr_main_section'>
+            <div class='qr_section'>
+                <p>PAY WITH ANY UPI APP</p>
+                <img src='data:image/png;base64,$qrBase64' width='90%'>
+                <img class='bhim_upi' src='img/bhim_upi_new.png' width='90%'>
+            </div>
+            <img class='apps_logo' src='img/all_payment_app_logo.png' alt='apps logo'>
+        </div>
+    </div>
+</body>
+
+</html>
